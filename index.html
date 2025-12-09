@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Navigation Bar</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        body {
+            background-color: #f5f5f5;
+            background-image: url("OBMC.webp");
+            background-size: cover;
+        }
+        .content-box {
+            max-width: 1000px;
+            background: #fff;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/OBMC_logo.png/600px-OBMC_logo.png"
+                     width="40" class="me-2">
+                OB Montessori
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Enroll</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                </ul>
+
+                <form class="d-flex ms-3">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button class="btn btn-primary">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content-box">
+        <p>
+            Lorem Ipsum is simply dummy text that has been used in printing for many years. It started back in the
+            1500s when a printer mixed around a set of type to create a sample text. Even after centuries, the same
+            passage is still being used because of how natural and readable it looks. Over time, it became common in
+            books, layouts, and eventually digital publishing. Today, it's still the go-to placeholder text for many
+            designers and editors.
+        </p>
+    </div>
+
+</body>
+</html>
